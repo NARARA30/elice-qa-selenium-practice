@@ -7,7 +7,7 @@ from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.common.by import By
 from webdriver_manager.chrome import ChromeDriverManager
 
-# 1. 브라우저 꺼짐 방지 옵션 설정
+# 1. 브라우저 꺼짐 방지 옵션 설정 ##주석
 chrome_options = Options()
 chrome_options.add_experimental_option("detach", False)  # 스크립트가 끝나도 브라우저가 꺼지지 않게하려면 True 로 변경
 chrome_options.add_argument("--start-maximized")  # 브라우저 창 최대화
